@@ -15,8 +15,8 @@
     "#validations/*": "./src/validations/*"
   },
   "scripts": {
-    "dev": "node --watch src/index.js",
-    "start": "node src/index.js",
+    "dev": "node init && node --watch src/index.js",
+    "start": "node init && node src/index.js",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
@@ -24,7 +24,7 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:studio": "drizzle-kit studio",
-    "dev:docker": "sh ./scripts/dev-start.sh",
+    "dev:docker": "node init && sh ./scripts/dev-start.sh",
     "prod:docker": "sh ./scripts/prod-deploy.sh",
     "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest"
   },
